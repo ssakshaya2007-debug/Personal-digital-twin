@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MyDigitalTwin</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <aside class="sidebar">
+    <h2>MyDigitalTwin</h2>
+    <p class="muted">PERSONAL DASHBOARD</p>
+    <a class="active" href="#overview">Overview</a>
+    <a href="#profile">My Profile</a>
+    <a href="#goals">Goals</a>
+    <a href="#activity">Activities</a>
+  </aside>
+  <main>
+    <header><div><p class="muted">PERSONAL DIGITAL TWIN</p><h1>Welcome, <span id="welcomeName">Student</span> 👋</h1><p class="muted">A digital snapshot of your learning journey.</p></div><button id="editBtn">Edit profile</button></header>
+    <section class="cards" id="overview">
+      <article class="card"><p>Learning progress</p><strong id="progressValue">68%</strong><div class="bar"><span id="progressBar"></span></div></article>
+      <article class="card"><p>Skills added</p><strong id="skillCount">4</strong><small>Keep building your skill profile</small></article>
+      <article class="card"><p>Active goals</p><strong id="goalCount">3</strong><small>Small steps make progress</small></article>
+    </section>
+    <section class="grid">
+      <article class="panel" id="profile">
+        <h2>My digital profile</h2>
+        <label>Your name<input id="nameInput" value="Student"></label>
+        <label>Course / Department<input id="courseInput" value="B.Sc. Computer Science"></label>
+        <label>Current focus<input id="focusInput" value="Web development"></label>
+        <h3>My skills</h3>
+        <div class="skill-row"><span>HTML & CSS</span><b>80%</b></div><div class="bar"><span style="width:80%"></span></div>
+        <div class="skill-row"><span>JavaScript</span><b>45%</b></div><div class="bar"><span style="width:45%"></span></div>
+        <div class="skill-row"><span>Python</span><b>60%</b></div><div class="bar"><span style="width:60%"></span></div>
+      </article>
+      <article class="panel">
+        <h2>Progress snapshot</h2>
+        <canvas id="progressChart"></canvas>
+        <p class="muted">Illustrative sample data. Update your profile and goals to personalize this demo.</p>
+      </article>
+    </section>
+    <section class="grid">
+      <article class="panel" id="goals">
+        <h2>My goals</h2>
+        <ul id="goalList"><li>Complete JavaScript basics</li><li>Build a portfolio website</li><li>Practice SQL queries</li></ul>
+        <div class="inline"><input id="goalInput" placeholder="Add a new goal"><button id="addGoal">Add</button></div>
+      </article>
+      <article class="panel" id="activity">
+        <h2>Daily activity</h2>
+        <p>What did you work on today?</p>
+        <div class="inline"><input id="activityInput" placeholder="e.g. Practised JavaScript"><button id="addActivity">Save</button></div>
+        <ul id="activityList"><li>Reviewed HTML forms</li><li>Watched a CSS tutorial</li></ul>
+      </article>
+    </section>
+    <footer>MyDigitalTwin · Frontend demonstration prototype</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
